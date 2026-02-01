@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Course Registration Form</title>
+    <link rel="icon" href="./assests/logoform.png" />
+  </head>
+  <body>
+    <form autocomplete="on">
+      <h1>Course Registration Form</h1>
+      <fieldset>
+        <legend>Personal Information</legend>
+        <table>
+          <tr>
+            <td><label for="fName"> Name:</label></td>
+            <td>
+              <input
+                type="text"
+                id="fName"
+                name="fName"
+                required
+                placeholder="ex:Sai Charan"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="Surname"> Surname:</label></td>
+            <td>
+              <input
+                type="text"
+                id="Surname"
+                name="Surname"
+                required
+                placeholder="ex:Ch"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="email"> Email:</label></td>
+            <td>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                required
+                placeholder="ex:sai.charan@gmail.com"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="ph"> Mobile number:</label></td>
+            <td>
+              <input
+                type="tel"
+                id="ph"
+                name="ph"
+                required
+                placeholder="ex:9876543210"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="pass"> Password:</label></td>
+            <td>
+              <input
+                type="password"
+                id="pass"
+                name="pass"
+                required
+                placeholder="ex:123456789"
+                maxlength="9"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="confpass"> Confirm Password:</label></td>
+            <td>
+              <input
+                type="password"
+                id="confpass"
+                name="confpass"
+                required
+                placeholder="ex:123456789"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="dob"> Date of Birth:</label></td>
+            <td><input type="date" id="dob" name="dob" required /></td>
+          </tr>
+          <tr>
+            <td><label for="age"> Age:</label></td>
+            <td>
+              <input
+                type="number"
+                id="age"
+                name="age"
+                required
+                min="20"
+                max="70"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="gen"> Gender:</label></td>
+            <td>
+              <input type="radio" id="gen" name="gen" value="male" />
+              <label for="male">Male</label>
+              <input type="radio" id="gen" name="gen" value="female" />
+              <label for="female">Female</label>
+              <input type="radio" id="gen" name="gen" value="other" />
+              <label for="other">Other</label>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="country"> Country:</label></td>
+            <td>
+              <select id="country" name="country" required>
+                <option value="" disabled selected>Select your country</option>
+                <option value="india">India</option>
+                <option value="usa">USA</option>
+                <option value="london">London</option>
+                <option value="south africa">South Africa</option>
+                <option value="greenland">Greenland</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="img">upload image:</label></td>
+            <td><input type="file" name="img" id="img" /></td>
+          </tr>
+          <tr>
+            <td><input type="reset" value="Reset" /></td>
+          </tr>
+        </table>
+      </fieldset>
+      <fieldset>
+        <legend>Course Details</legend>
+        <table>
+          <tr>
+            <td><label for="course"> Course:</label></td>
+            <td>
+              <select id="course" name="course" required>
+                <option value="none" disabled selected>
+                  Select your course
+                </option>
+                <option value="java">java</option>
+                <option value="python">Python</option>
+                <option value="data science">Data Science</option>
+                <option value="full stack" selected>Full Stack</option>
+                <option value="frontend">Frontend</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="del">Delivery mode:</label></td>
+            <td>
+              <input type="radio" id="del" name="del" value="online" />
+              <label for="online">Online</label>
+              <input type="radio" id="del" name="del" value="offline" checked />
+              <label for="offline">Offline</label>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="range">coding level:</label></td>
+            <td>
+              <input
+                type="range"
+                id="range"
+                name="range"
+                min="1"
+                max="10"
+                value="5"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="time">Preferred time:</label></td>
+            <td>
+              <input
+                type="time"
+                id="time"
+                name="time"
+                placeholder="Select time"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="comments"> Comments:</label></td>
+            <td>
+              <textarea
+                name="comments"
+                id="comments"
+                cols="70"
+                rows="10"
+                placeholder="Any comments..."
+                style="resize: none"
+                maxlength="1000"
+              ></textarea>
+            </td>
+          </tr>
+          <tr>
+            <td><button type="submit" value="Submit">Submit</button></td>
+          </tr>
+        </table>
+      </fieldset>
+    </form>
+  </body>
+</html>
